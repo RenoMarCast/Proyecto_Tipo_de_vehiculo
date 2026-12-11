@@ -1,4 +1,5 @@
 package Modelo;
 
-public class UsoVehiculo {
+public enum UsoVehiculo {
+    MILITAR, CIVIL
 }

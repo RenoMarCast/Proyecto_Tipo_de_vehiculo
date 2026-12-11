@@ -1,4 +1,6 @@
 package Modelo;
 
-public interface M {
+public interface Motor {
+    // indicar qué debe hacer
+    public short calcularRevolucionesMotor(short fuerza, short radio);
 }
